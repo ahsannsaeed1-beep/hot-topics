@@ -1,0 +1,190 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HOT TOPICS OF THE DAY — Every Topic Has a Story. Every Voice Matters.</title>
+<meta name="description" content="Real conversations. Different perspectives. Important questions. Join the discussion and make your voice part of the conversation.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:#070b14;color:#f6f1e7;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{max-width:100%}
+.wrap{max-width:1280px;margin:auto;padding:0 28px}.serif{font-family:Fraunces,Georgia,serif}
+header{position:sticky;top:0;z-index:50;background:rgba(7,11,20,.92);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1f}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:74px}
+.logo{display:flex;gap:12px;align-items:center;font-weight:900;letter-spacing:.04em;line-height:1.05}.logo b{color:#ff5a1f}
+.mark{width:42px;height:42px;background:#ff5a1f;color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-size:26px;border-radius:50% 50% 50% 6px}
+.links{display:flex;gap:28px;font-size:14px;font-weight:600}.links a:hover{color:#ff7a45}
+.btn{border:0;background:#ff5a1f;color:#fff;padding:14px 22px;font-weight:800;letter-spacing:.03em;border-radius:999px;transition:.25s}.btn:hover{background:#ff743d;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid #ffffff55}.btn.dark{background:#101827}
+.burger{display:none;background:none;border:1px solid #ffffff44;color:#fff;border-radius:10px;padding:9px 13px}
+.mobile{display:none;padding:16px 28px 22px;border-top:1px solid #ffffff1c}.mobile.open{display:grid;gap:12px;font-weight:700}
+.hero{position:relative;padding:78px 0 64px;background:radial-gradient(700px 420px at 85% 10%,#ff5a1f38,transparent 65%),radial-gradient(600px 400px at 5% 90%,#284a8a55,transparent 60%),linear-gradient(160deg,#0a1120,#070b14 60%)}
+.eyebrow{color:#ff8a5c;font-weight:800;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+h1{font-family:Fraunces,Georgia,serif;font-size:clamp(44px,6.2vw,84px);line-height:.98;letter-spacing:-.01em;margin:18px 0 22px;max-width:760px}
+h1 em{color:#ff5a1f;font-style:italic}.lead{font-size:19px;color:#d8d2c4;max-width:620px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#b9b2a2;font-size:13px}.trust b{color:#fff;display:block;font-size:17px}
+.stack{position:relative;min-height:520px}
+.card{background:#f6f1e7;color:#141a26;border-radius:22px;padding:26px;box-shadow:0 30px 70px #0009}
+.card.main{position:absolute;inset:36px 30px auto 0;transform:rotate(-2deg)}
+.card.back{position:absolute;right:0;bottom:26px;width:72%;background:#16233c;color:#f6f1e7;transform:rotate(2.5deg);border:1px solid #ffffff2a}
+.card.mini{position:absolute;left:8px;bottom:0;width:56%;background:#ff5a1f;color:#fff;transform:rotate(-1deg);padding:20px 24px}
+.pill{display:inline-block;background:#ff5a1f1c;color:#d8430d;border:1px solid #ff5a1f55;padding:4px 11px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.back .pill{color:#ffb08c}.sample{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.65;font-weight:800}
+.card h3{font-family:Fraunces,serif;font-size:30px;line-height:1.12;margin:14px 0 10px}.card p{color:#4c5464}.back p{color:#c9cfdd}
+.who{display:flex;align-items:center;gap:11px;margin-top:18px;font-size:13px}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;flex:none}
+.stats{display:flex;gap:18px;margin-top:16px;font-size:13px;font-weight:700}
+.ticker{border-block:1px solid #ffffff1f;padding:14px 0;overflow:hidden;white-space:nowrap;color:#cfc8b8;font-weight:700;letter-spacing:.06em;font-size:13px}
+.ticker span{margin:0 22px}.ticker b{color:#ff5a1f}
+section{padding:84px 0}.light{background:#f6f1e7;color:#141a26}.light .lead{color:#4c5464}
+h2{font-family:Fraunces,serif;font-size:clamp(34px,4.4vw,56px);line-height:1.04;margin:14px 0 16px;max-width:760px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 28px}
+.chip{border:1px solid #141a2633;background:transparent;padding:10px 17px;border-radius:999px;font-weight:700;color:inherit}.chip.on{background:#141a26;color:#f6f1e7;border-color:#141a26}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.topic{background:#fffdf7;border:1px solid #141a2618;border-radius:20px;overflow:hidden;transition:.25s}.topic:hover{transform:translateY(-5px);box-shadow:0 24px 44px #141a2622}
+.art{height:168px;display:flex;align-items:flex-end;padding:18px;color:#fff;font-family:Fraunces,serif;font-size:44px;font-weight:900}
+.topic .body{padding:22px}.topic h3{font-family:Fraunces,serif;font-size:23px;line-height:1.18;margin:12px 0 9px}.topic p{color:#565e6e;font-size:14.5px}
+.meta{display:flex;justify-content:space-between;gap:10px;margin-top:18px;font-size:12.5px;color:#7a7285;font-weight:600}
+.feed{display:grid;grid-template-columns:1.55fr .85fr;gap:34px;align-items:start}
+.post{background:#101827;border:1px solid #ffffff1e;border-radius:22px;padding:28px;margin-bottom:20px}
+.post h3{font-family:Fraunces,serif;font-size:28px;line-height:1.18;margin:13px 0 10px}.post p{color:#c6cddc}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.act{background:#ffffff10;border:1px solid #ffffff24;color:#f6f1e7;padding:9px 15px;border-radius:999px;font-weight:700;font-size:13.5px}.act.on{background:#ff5a1f;border-color:#ff5a1f}
+.thread{display:none;margin-top:20px;border-top:1px solid #ffffff1e;padding-top:18px}.thread.open{display:block}
+.comment{display:flex;gap:12px;margin-bottom:15px;font-size:14.5px;color:#d5dae6}.comment b{color:#fff}
+.side{background:#f6f1e7;color:#141a26;border-radius:22px;padding:26px;margin-bottom:20px}.side h3{font-family:Fraunces,serif;font-size:24px;margin-bottom:16px}
+.rank{display:flex;gap:14px;padding:13px 0;border-top:1px solid #141a2618}.rank b.num{font-family:Fraunces,serif;color:#ff5a1f;font-size:22px}
+.person{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #141a2618;font-size:14px}.person small{display:block;color:#6b7280}
+.composer{background:linear-gradient(145deg,#16233c,#0c1424);border:1px solid #ffffff24;border-radius:28px;padding:44px;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px}
+label{font-size:13px;font-weight:800;letter-spacing:.05em;display:block;margin:0 0 8px}
+input,textarea,select{width:100%;background:#ffffff0d;border:1px solid #ffffff30;color:#fff;border-radius:14px;padding:15px 16px;font:inherit;margin-bottom:18px}
+select option{color:#141a26}textarea{min-height:118px;resize:vertical}
+.note{font-size:13px;color:#aeb6c8;margin-top:14px}.ok{display:none;background:#1d594833;border:1px solid #3fae7c88;color:#bff0d4;padding:15px 18px;border-radius:14px;margin-top:18px;font-weight:600}
+.err{color:#ffb08c;font-size:13px;font-weight:700;min-height:20px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:18px}.value{border:1px solid #141a2622;border-radius:18px;padding:22px;background:#fffdf7}.value b{font-family:Fraunces,serif;font-size:20px;display:block;margin-bottom:7px}.value p{color:#565e6e;font-size:14.5px}
+footer{background:#05080f;border-top:1px solid #ffffff1c;padding:64px 0 0}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:38px;padding-bottom:44px}
+.foot h4{margin-bottom:16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#ff8a5c}
+.foot a{display:block;color:#c6cddc;margin-bottom:10px;font-size:14.5px}.foot a:hover{color:#fff}
+.close{font-family:Fraunces,serif;font-size:clamp(28px,3.6vw,44px);line-height:1.12;max-width:640px;margin-bottom:14px}
+.bottom{border-top:1px solid #ffffff1c;padding:16px 0;display:flex;justify-content:space-between;flex-wrap:nowrap;gap:12px;font-size:12px;color:#98a1b5;white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);background:#f6f1e7;color:#141a26;padding:14px 22px;border-radius:999px;font-weight:800;z-index:99;transition:.35s;box-shadow:0 18px 40px #0008}.toast.show{transform:translate(-50%,0)}
+.modal{display:none;position:fixed;inset:0;background:#04070cd9;z-index:90;place-items:center;padding:20px}.modal.open{display:grid}
+.sheet{background:#f6f1e7;color:#141a26;max-width:560px;width:100%;border-radius:24px;padding:34px}.sheet h3{font-family:Fraunces,serif;font-size:30px;margin-bottom:12px}.sheet p{color:#4c5464;margin-bottom:12px}
+.reveal{opacity:1}
+@media(max-width:980px){.links{display:none}.burger{display:block}.hero-grid,.feed,.composer,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.stack{min-height:500px}}
+@media(max-width:600px){.wrap{padding:0 18px}.grid{grid-template-columns:1fr}.hero{padding:48px 0 44px}.stack{min-height:540px}.card.main{right:0}.card.back{width:88%}.card.mini{width:78%}section{padding:58px 0}.composer{padding:28px 22px}.values{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.bottom{font-size:10.5px}.nav .btn{display:none}h1{font-size:43px}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span class="mark">H</span><span>HOT TOPICS<br><b>OF THE DAY</b></span></a>
+<nav class="links"><a href="#trending">Trending</a><a href="#feed">Discussion Feed</a><a href="#start">Start a Discussion</a><a href="#community">Community</a><a href="#about">About</a></nav>
+<a class="btn" href="#start">Start a Discussion</a>
+<button class="burger" id="burger" aria-label="Open menu">Menu</button></div>
+<nav class="mobile" id="mobile"><a href="#trending">Trending Topics</a><a href="#feed">Discussion Feed</a><a href="#start">Start a Discussion</a><a href="#community">Community</a><a href="#about">About the Platform</a><a href="#footer">Contact</a></nav></header>
+
+<main id="top">
+<div class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">Every Topic Has a Story. Every Voice Matters.</p>
+<h1>THE TOPICS EVERYONE IS <em>TALKING ABOUT.</em></h1>
+<p class="lead">Real conversations. Different perspectives. Important questions. Join the discussion and make your voice part of the conversation.</p>
+<div class="ctas"><a class="btn" href="#start">START A DISCUSSION</a><a class="btn ghost" href="#trending">EXPLORE HOT TOPICS</a></div>
+<div class="trust"><span><b>Sample</b>demo discussions</span><span><b>7</b>topic communities</span><span><b>Open</b>to every perspective</span></div></div>
+<div class="stack" aria-label="Featured discussion preview">
+<article class="card main"><span class="pill">Trending #1 · Sample</span><h3>Why are people finding it harder to trust each other nowadays?</h3><p>A conversation about kindness, caution, and what changed between neighbours, friends and strangers.</p>
+<div class="who"><span class="av" style="background:#ff5a1f">M</span><span><b>Maya R.</b><br>Relationships &amp; Everyday Life · 2h ago</span></div>
+<div class="stats"><span>💬 248 replies</span><span>♥ 1.2k reactions</span><span>↗ Share</span></div></article>
+<article class="card back"><span class="pill">Rising fast · Sample</span><h3 style="font-size:24px">Does social media bring people closer — or make them more isolated?</h3><p>184 people are discussing this now.</p></article>
+<article class="card mini"><span class="sample">Sample activity</span><p style="color:#fff;font-weight:800;margin-top:6px">“This changed how I see it.” — a voice in today's debate</p></article>
+</div></div></div>
+<div class="ticker"><span><b>TODAY</b> Trust &amp; community</span><span><b>DEBATE</b> Passion vs stability</span><span><b>TECH</b> AI at work</span><span><b>LIFE</b> Rent, family, friendship</span><span><b>VOICES</b> Your perspective deserves to be heard</span></div>
+
+<section class="light" id="trending"><div class="wrap">
+<p class="eyebrow">Trending Topics · Sample demo content</p><h2>What the community is talking about today.</h2>
+<p class="lead">Filter by the conversations that matter to you — real-life problems, honest opinions and questions worth debating.</p>
+<div class="filters" id="filters"></div><div class="grid" id="topics"></div>
+</div></section>
+
+<section id="feed"><div class="wrap">
+<p class="eyebrow">Discussion Feed · Sample</p><h2>Read. Think. Contribute. Debate.</h2>
+<div class="feed"><div id="posts"></div>
+<aside id="community">
+<div class="side"><h3>Most discussed</h3><div id="ranked"></div></div>
+<div class="side"><h3>Popular contributors</h3><div id="people"></div><p class="sample" style="margin-top:12px">Sample profiles</p></div>
+<div class="side"><h3>Community highlights</h3><p style="color:#4c5464">The most thoughtful replies rise here — respectful disagreement, lived experience and ideas that move a conversation forward.</p><div class="stats"><span>Latest conversations</span><span>·</span><span>Most engaging</span></div></div>
+</aside></div></div></section>
+
+<section id="start" style="padding-top:10px"><div class="wrap"><div class="composer">
+<div><p class="eyebrow">Start a Discussion</p><h2>What's on your mind today?</h2><p class="lead">A real-life problem, an opinion you cannot shake, or a question you want honest answers to — put it into words.</p><p class="note">Demo composer: publishing here shows a preview only. Nothing is posted or sent.</p></div>
+<form id="composer" novalidate>
+<label for="ct">Topic title</label><input id="ct" placeholder="Give your discussion a clear title">
+<label for="cb">Write your thoughts</label><textarea id="cb" placeholder="Share the story, the problem, or the question..."></textarea>
+<label for="cc">Select category</label><select id="cc"><option value="">Choose a category</option></select>
+<p class="err" id="err"></p><button class="btn" type="submit" style="width:100%">Publish Discussion</button>
+<div class="ok" id="ok"></div></form>
+</div></div></section>
+
+<section class="light" id="about"><div class="wrap about">
+<div><p class="eyebrow">About the Platform</p><h2>A PLACE WHERE IDEAS MEET PERSPECTIVES.</h2>
+<p class="lead">Hot Topics of the Day is a space where people share their experiences, discuss everyday challenges, exchange opinions and explore subjects that matter — human, inclusive and authentic.</p>
+<div class="ctas"><a class="btn dark" href="#feed">Join the Conversation</a></div></div>
+<div class="values">
+<div class="value"><b>Every voice matters</b><p>Quiet experiences count as much as loud opinions.</p></div>
+<div class="value"><b>Disagree with respect</b><p>Challenge ideas, never people.</p></div>
+<div class="value"><b>Real life first</b><p>Problems, choices and questions people actually face.</p></div>
+<div class="value"><b>Return tomorrow</b><p>New topics every day, conversations that keep growing.</p></div>
+</div></div></section>
+</main>
+
+<footer id="footer"><div class="wrap">
+<p class="close">Your perspective deserves to be heard.</p>
+<div class="foot">
+<div><a class="logo" href="#top"><span class="mark">H</span><span>HOT TOPICS<br><b>OF THE DAY</b></span></a><p style="color:#98a1b5;margin-top:16px;max-width:300px">Every Topic Has a Story. Every Voice Matters.</p></div>
+<div><h4>Explore</h4><a href="#trending">Today's Hot Topics</a><a href="#feed">Discussion Feed</a><a href="#start">Start a Discussion</a><a href="#community">Community</a></div>
+<div><h4>Community</h4><a href="#" data-doc="guidelines">Community Guidelines</a><a href="#about">About</a><a href="#" data-doc="contact">Contact</a></div>
+<div><h4>Legal</h4><a href="#" data-doc="privacy">Privacy Policy</a><a href="#" data-doc="terms">Terms &amp; Conditions</a><a href="#" data-doc="social">Social Media</a></div>
+</div>
+<div class="bottom"><span>© Hot Topics of the Day — concept</span><span>Sample demo content</span></div>
+</div></footer>
+
+<div class="modal" id="modal"><div class="sheet"><h3 id="mt"></h3><p id="mb"></p><p class="sample">Concept placeholder — final text to be confirmed</p><button class="btn dark" id="mclose">Close</button></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const cats=["Today's Hot Topics","Relationships & Everyday Life","Society & Community","Technology & Future","Business & Money","Opinions & Debates","Real-Life Problems"];
+const topics=[
+["Why are people finding it harder to trust each other nowadays?","Neighbours, friendships and everyday kindness — what changed, and can it change back?","Relationships & Everyday Life","Maya R.","2h ago",248,"linear-gradient(135deg,#ff5a1f,#b92c0c)","01"],
+["Does social media bring people closer or make them more isolated?","More connected than ever, yet lonelier than before. Which side are you on?","Technology & Future","Daniel K.","3h ago",184,"linear-gradient(135deg,#284a8a,#101f3d)","02"],
+["Is financial stability more important than following your passion?","A steady income or the work you love — must it really be one or the other?","Business & Money","Priya S.","4h ago",167,"linear-gradient(135deg,#1d5948,#0c2b21)","03"],
+["Should neighbours still look out for each other?","Small acts, shared streets and the community spirit many people miss.","Society & Community","Tom H.","5h ago",121,"linear-gradient(135deg,#7a3b8f,#34164a)","04"],
+["Rent keeps rising. How are families actually coping?","Real budgets, hard choices and ideas that are genuinely helping.","Real-Life Problems","Aisha M.","6h ago",203,"linear-gradient(135deg,#c98a1b,#7a4d08)","05"],
+["Is it ever right to cut off a lifelong friend?","Loyalty, boundaries and knowing when a friendship has run its course.","Opinions & Debates","Leo F.","7h ago",142,"linear-gradient(135deg,#0f766e,#083f3a)","06"]];
+const posts=[
+["Why are people finding it harder to trust each other nowadays?","I grew up on a street where doors stayed open. Now we barely know the people next door. Is it the news, social media, or have we simply become too busy to care?","Relationships & Everyday Life","Maya R.","M","#ff5a1f",248,1200,[["Sofia L.","S","#284a8a","I think caution replaced curiosity. We assume the worst first now."],["James O.","J","#1d5948","Our street started a small group chat and it genuinely changed things."]]],
+["Does social media bring people closer or make them more isolated?","I talk to friends across the world every day, yet I can go a week without a real conversation nearby. Are we closer, or just more visible to each other?","Technology & Future","Daniel K.","D","#284a8a",184,860,[["Nina P.","N","#7a3b8f","Both. It depends entirely on whether it replaces or supports real time together."],["Omar A.","O","#c98a1b","The feed shows everyone, but nobody really sees you."]]],
+["Is financial stability more important than following your passion?","At 30, with bills and family depending on me, chasing a dream feels selfish. But staying in work I dislike feels like slowly giving up. What would you choose?","Business & Money","Priya S.","P","#1d5948",167,940,[["Grace W.","G","#b92c0c","Stability first, passion in the margins — then let it grow."],["Ben T.","B","#0f766e","I chose passion at 34. Hard years, but I would not trade them."]]]];
+const $=s=>document.querySelector(s), toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)};
+$('#burger').onclick=()=>$('#mobile').classList.toggle('open');
+document.querySelectorAll('#mobile a').forEach(a=>a.onclick=()=>$('#mobile').classList.remove('open'));
+const filters=$('#filters');
+cats.forEach((c,i)=>{const b=document.createElement('button');b.className='chip'+(i==0?' on':'');b.textContent=c;b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderTopics(c)};filters.appendChild(b)});
+function renderTopics(cat){$('#topics').innerHTML=topics.filter(t=>cat=="Today's Hot Topics"||t[2]==cat).map(t=>`<article class="topic"><div class="art" style="background:${t[6]}">${t[7]}</div><div class="body"><span class="pill">${t[2]}</span> <span class="sample">Sample</span><h3>${t[0]}</h3><p>${t[1]}</p><div class="meta"><span>${t[3]} · ${t[4]}</span><span>💬 ${t[5]} replies</span></div><div class="actions"><button class="act" style="background:#141a26;color:#fff" onclick="document.getElementById('feed').scrollIntoView({behavior:'smooth'})">Join discussion</button></div></div></article>`).join('')||'<p>No sample topics in this category yet.</p>'}
+renderTopics(cats[0]);
+$('#posts').innerHTML=posts.map((p,i)=>`<article class="post"><span class="pill">${p[2]}</span> <span class="sample">Sample discussion</span><h3>${p[0]}</h3><p>${p[1]}</p>
+<div class="who"><span class="av" style="background:${p[5]}">${p[4]}</span><span><b>${p[3]}</b><br><span style="color:#98a1b5">Community member · Sample profile</span></span></div>
+<div class="actions"><button class="act join" data-i="${i}">💬 ${p[6]} comments — Join discussion</button><button class="act react" data-n="${p[7]}">♥ <span>${p[7].toLocaleString()}</span></button><button class="act share">↗ Share</button></div>
+<div class="thread" id="thread${i}">${p[8].map(c=>`<div class="comment"><span class="av" style="background:${c[2]};width:34px;height:34px;font-size:13px">${c[1]}</span><p><b>${c[0]}</b><br>${c[3]}</p></div>`).join('')}
+<label for="reply${i}">Add your perspective</label><input id="reply${i}" placeholder="Write a respectful reply..."><button class="btn reply" data-i="${i}">Post Reply (Demo)</button>
+<p class="note">Demo only — replies are not posted or sent.</p></div></article>`).join('');
+document.querySelectorAll('.join').forEach(b=>b.onclick=()=>{const t=$('#thread'+b.dataset.i);t.classList.toggle('open');b.textContent=b.textContent.includes('Join')?'💬 Hide discussion':'💬 Join discussion'});
+document.querySelectorAll('.react').forEach(b=>b.onclick=()=>{const on=b.classList.toggle('on');let n=+b.dataset.n+(on?1:0);b.querySelector('span').textContent=n.toLocaleString()});
+document.querySelectorAll('.share').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(location.href)}catch(e){}toast('Discussion link copied — share the conversation')});
+document.querySelectorAll('.reply').forEach(b=>b.onclick=()=>{const v=$('#reply'+b.dataset.i).value.trim();toast(v?'Demo reply noted — nothing was posted or sent':'Write a reply first')});
+$('#ranked').innerHTML=topics.slice(0,4).map((t,i)=>`<div class="rank"><b class="num">${i+1}</b><div><b>${t[0]}</b><br><small style="color:#6b7280">${t[5]} replies · ${t[2]}</small></div></div>`).join('');
+$('#people').innerHTML=[["Maya R.","M","#ff5a1f","Thoughtful starter of today's top debate"],["Priya S.","P","#1d5948","Honest voices on money and family"],["Daniel K.","D","#284a8a","Technology questions people actually answer"]].map(p=>`<div class="person"><span class="av" style="background:${p[2]}">${p[1]}</span><span><b>${p[0]}</b><small>${p[3]}</small></span></div>`).join('');
+cats.slice(1).forEach(c=>{const o=document.createElement('option');o.textContent=c;$('#cc').appendChild(o)});
+$('#composer').onsubmit=e=>{e.preventDefault();const t=$('#ct').value.trim(),b=$('#cb').value.trim(),c=$('#cc').value;
+if(t.length<8||b.length<20||!c){$('#err').textContent='Add a clear title (8+ characters), your thoughts (20+ characters) and a category.';$('#ok').style.display='none';return}
+$('#err').textContent='';const ok=$('#ok');ok.style.display='block';ok.textContent=`Demo preview ready: “${t}” in ${c}. Nothing was posted or sent — this concept shows how publishing will feel.`;toast('Demo discussion preview ready')};
+const docs={guidelines:["Community Guidelines","Be respectful, challenge ideas not people, share honestly, and keep private details private. Final guidelines to be confirmed before launch."],contact:["Contact","Contact details to be confirmed. This concept shows where the community team will be reachable."],privacy:["Privacy Policy","Privacy policy to be confirmed before launch. No data is collected by this demo concept."],terms:["Terms & Conditions","Terms to be confirmed before launch. This is a design concept with sample demo content."],social:["Social Media","Social profiles to be confirmed. Links will connect here once the community launches."]};
+document.querySelectorAll('[data-doc]').forEach(a=>a.onclick=e=>{e.preventDefault();const d=docs[a.dataset.doc];$('#mt').textContent=d[0];$('#mb').textContent=d[1];$('#modal').classList.add('open')});
+$('#mclose').onclick=()=>$('#modal').classList.remove('open');$('#modal').onclick=e=>{if(e.target.id=='modal')e.target.classList.remove('open')};
+</script></body></html>
