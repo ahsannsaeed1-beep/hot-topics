@@ -21,11 +21,11 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(44px,6.2vw,84px);line-heig
 h1 em{color:#ff5a1f;font-style:italic}.lead{font-size:19px;color:#d8d2c4;max-width:620px}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
 .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#b9b2a2;font-size:13px}.trust b{color:#fff;display:block;font-size:17px}
-.stack{position:relative;min-height:520px}
+.stack{display:grid;gap:18px}
 .card{background:#f6f1e7;color:#141a26;border-radius:22px;padding:26px;box-shadow:0 30px 70px #0009}
-.card.main{position:absolute;inset:36px 30px auto 0;transform:rotate(-2deg)}
-.card.back{position:absolute;right:0;bottom:26px;width:72%;background:#16233c;color:#f6f1e7;transform:rotate(2.5deg);border:1px solid #ffffff2a}
-.card.mini{position:absolute;left:8px;bottom:0;width:56%;background:#ff5a1f;color:#fff;transform:rotate(-1deg);padding:20px 24px}
+.card.main{transform:rotate(-1deg)}
+.card.back{justify-self:end;width:88%;background:#16233c;color:#f6f1e7;transform:rotate(1deg);border:1px solid #ffffff2a}
+.card.mini{width:78%;background:#ff5a1f;color:#fff;transform:rotate(-.6deg);padding:20px 24px}
 .pill{display:inline-block;background:#ff5a1f1c;color:#d8430d;border:1px solid #ff5a1f55;padding:4px 11px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .back .pill{color:#ffb08c}.sample{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.65;font-weight:800}
 .card h3{font-family:Fraunces,serif;font-size:30px;line-height:1.12;margin:14px 0 10px}.card p{color:#4c5464}.back p{color:#c9cfdd}
@@ -71,8 +71,8 @@ footer{background:#05080f;border-top:1px solid #ffffff1c;padding:64px 0 0}
 .modal{display:none;position:fixed;inset:0;background:#04070cd9;z-index:90;place-items:center;padding:20px}.modal.open{display:grid}
 .sheet{background:#f6f1e7;color:#141a26;max-width:560px;width:100%;border-radius:24px;padding:34px}.sheet h3{font-family:Fraunces,serif;font-size:30px;margin-bottom:12px}.sheet p{color:#4c5464;margin-bottom:12px}
 .reveal{opacity:1}
-@media(max-width:980px){.links{display:none}.burger{display:block}.hero-grid,.feed,.composer,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.stack{min-height:500px}}
-@media(max-width:600px){.wrap{padding:0 18px}.grid{grid-template-columns:1fr}.hero{padding:48px 0 44px}.stack{min-height:540px}.card.main{right:0}.card.back{width:88%}.card.mini{width:78%}section{padding:58px 0}.composer{padding:28px 22px}.values{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.bottom{font-size:10.5px}.nav .btn{display:none}h1{font-size:43px}}
+@media(max-width:980px){.links{display:none}.burger{display:block}.hero-grid,.feed,.composer,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.wrap{padding:0 18px}.grid{grid-template-columns:1fr}.hero{padding:48px 0 44px}.card.back{width:94%}.card.mini{width:92%}section{padding:58px 0}.composer{padding:28px 22px}.values{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.bottom{font-size:10.5px}.nav .btn{display:none}h1{font-size:43px}}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="logo" href="#top"><span class="mark">H</span><span>HOT TOPICS<br><b>OF THE DAY</b></span></a>
